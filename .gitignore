@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.env*
+*.log
+*.tmp
+*.blend*
+*.dat
+*.wav
+geodata16/
+terrain-tools/
+tools/
+studio/joint96smoke/
+studio/.cache/
+studio/*auditapp.js
+studio/audit96app.js
+

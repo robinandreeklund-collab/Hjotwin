@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Guldkroksbadet",
+    "summary": "Bassängerna är stängda för säsongen. Badet öppnar igen i juni 2027. Exakt datum och tider för motionssim saknas.",
+    "url": "https://hjo.se/Kultur_turism_fritid/friluftsliv-och-motion/guldkroksbadet2/",
+    "checked": "2026-12-27",
+    "place": 23
+  },
+  {
+    "name": "Badhyttsbastun",
+    "summary": "Södra långhuset. Gratis utan bokning mån 17–19 och ons 13–15. Övriga tider bokas i Rbok.",
+    "url": "https://hjo.se/Kultur_turism_fritid/friluftsliv-och-motion/guldkroksbadet2/badhytter/",
+    "checked": "2026-12-27",
+    "place": 27
+  },
+  {
+    "name": "Hjo stadsbibliotek",
+    "summary": "Mån–ons och fre 10–18, tors 12–20, lör 11–17, sön stängt. Stängt 24–26 och 31 dec 2026 samt 1 och 6 jan 2027.",
+    "url": "https://hjo.se/Kultur_turism_fritid/biblioteket/besok-hjo-stadsbibliotek/oppetider2/",
+    "checked": "2026-12-27",
+    "place": 85
+  },
+  {
+    "name": "Turistinformation · Kulturkvarteret",
+    "summary": "Husets tider är mån–ons och fre 10–18, tors 12–20, lör 11–17. Stängt söndagar, 24–26 och 31 dec 2026 samt 1 och 6 jan 2027.",
+    "url": "https://hjo.se/nyheter/20262/december/kulturkvarterets-kontaktcenters-och-stadshusets-oppettider-vid-jul-och-nyar2/",
+    "checked": "2026-12-27",
+    "place": 85
+  },
+  {
+    "name": "Hjo gästhamn · hamnkontoret",
+    "summary": "Bemannat dagligen 6 juni–17 aug kl. 08–10 och 17–20. Övrig säsong nås hamnvärden på 0503-350 85. Bokning vardagar 08–16.",
+    "url": "https://hjo.se/trafik--utemiljo/hamn/",
+    "checked": "2026-12-27",
+    "place": 13
+  },
+  {
+    "name": "Offentliga toaletter",
+    "summary": "Bangatan, torget, hamnen och Stadsparken alla dagar 06–20 året runt. Strandpromenaden från mitten av juni till 31 augusti.",
+    "url": "https://www.hjo.se/trafik--utemiljo/gator-och-torg/offentliga-toaletter/",
+    "checked": "2026-12-27",
+    "place": null
+  },
+  {
+    "name": "Kontaktcenter · besök",
+    "summary": "Bangatan 1 B. Mån–ons och fre 10–12 och 13–16, tors 13–16. Dag före helgdag 10–12. Stängt 31 dec 2026 samt 1 och 6 jan 2027.",
+    "url": "https://hjo.se/kommun--politik/kontakta-hjo-kommun/",
+    "checked": "2026-12-27",
+    "place": 85
+  }
+]

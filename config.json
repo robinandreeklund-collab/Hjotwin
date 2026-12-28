@@ -1,0 +1,38 @@
+{
+  "name": "Hjo",
+  "bbox": [58.2830, 14.2550, 58.3260, 14.3080],
+  "units": "meter, Z upp, X = ost, Y = nord. Hojder ar meter over havet.",
+  "grid": 5.0,
+  "texture_m_per_px": 0.5,
+  "dem_zoom": 14,
+  "z_scale": 1.0,
+  "old_town": {"lat": 58.3030, "lon": 14.2895, "radius": 520},
+  "eave_overhang": 0.45,
+  "road_widths": {
+    "motorway": 12, "trunk": 10, "primary": 8.5, "secondary": 7.5, "tertiary": 6.5,
+    "unclassified": 5.5, "residential": 5.5, "living_street": 5, "service": 3.5,
+    "pedestrian": 4, "track": 2.5, "footway": 1.6, "path": 1.2, "cycleway": 2.4, "steps": 1.6
+  },
+  "ground_colors": {
+    "ground": "#7C9A55", "forest": "#3F5A33", "park": "#6FA050", "residential": "#86A062",
+    "industrial_area": "#9A9892", "sand": "#D9C99A", "pond": "#3C6E86", "lakebed": "#6E7A66",
+    "verge": "#8A8674", "parking": "#55565A", "square": "#A39B8C",
+    "farmland": ["#C9B96B", "#A8B565", "#8FAE5C", "#B59E62", "#D2C27A", "#93794F"]
+  },
+  "palettes": {
+    "old_wood": ["#E8D9A0", "#D9B95B", "#F1EDE0", "#C9D2C0", "#E3C4B0", "#B8C4CC", "#8C2F22", "#D8CBB0", "#9FAE94", "#F1EDE0", "#E8D9A0"],
+    "wood": ["#F3F1EA", "#E6D48F", "#8C2F22", "#A9B4B8", "#5A5F63", "#C8B79A", "#F3F1EA", "#8C2F22"],
+    "brick": ["#8F4A36", "#B8895A", "#6E3B30", "#C9B38E", "#8F4A36"],
+    "shed": ["#8C2F22", "#8C2F22", "#F3F1EA", "#6B5A48", "#A9B4B8"],
+    "large": ["#C9C7C0", "#B9BDC0", "#D8D2C4", "#9AA3A8", "#A2553F", "#E2DED2"],
+    "roof_tile": ["#8F4433", "#7E3A2C", "#9A4D38", "#86402F"],
+    "roof_dark": ["#3A3A3D", "#4A4744", "#55423A", "#333538"],
+    "roof_sheet": ["#26282B", "#7A2E25", "#3C4043"],
+    "roof_flat": ["#6B6B6B", "#57585A", "#7A7873"],
+    "door": ["#3F5A45", "#5A3A2A", "#F0EEE8", "#2F3E55", "#7A2A22"],
+    "car": ["#E9E9E6", "#B8BCC0", "#1C1D20", "#8A1F1C", "#22406E", "#5E6368", "#E9E9E6", "#3B3F45"],
+    "trim": "#F4F2EC",
+    "church": "#F2EFE6",
+    "chimney": "#7A3A2C"
+  }
+}

@@ -1,0 +1,19 @@
+#facts29{position:fixed;z-index:6;right:2.7vw;top:82px;width:min(382px,94vw);max-height:calc(100dvh - 166px);overflow:auto;background:#092531f5;border:1px solid #ffffff36;border-radius:22px;box-shadow:0 12px 48px #001c2966;color:#edf9fb;scrollbar-width:thin;scrollbar-color:#65818a transparent;overscroll-behavior:contain;user-select:text;font:14px/1.45 'Segoe UI',sans-serif}
+#facts29 section{position:sticky;top:0;z-index:1;background:#0d2b37;padding:16px 18px 12px;border-bottom:1px solid #ffffff20}
+#facts29 h2{font:26px Georgia;margin:0 0 12px}#facts29 button{padding:8px 12px;font-size:12px;margin:0 3px 0 0}#facts29 section>button{float:right}
+#facts29 article{padding:14px 19px;border-bottom:1px solid #ffffff20}
+#facts29 strong{font:26px Georgia;color:#ffdfa4}#facts29 h3{margin:0 0 6px;font-size:16px}
+#facts29 p{margin:6px 0;color:#cae0e6;font-size:13px}#facts29 a{display:inline-block;font-size:12px;color:#99e4dc;text-underline-offset:3px;margin:6px 12px 0 0}
+#facts29 summary{cursor:pointer;color:#a6e5dc;font-size:13px;padding:8px 0}
+#facts29 select{margin:0 0 10px;padding:8px 13px}#facts29 svg{display:block;width:100%}
+#facts29 .visit{background:#96e5d7;color:#05303b;margin-top:8px}#facts29 .sub{font-size:11.5px;color:#9ebbc5}#facts29 .warn{color:#ffdc94}
+body.clean #facts29{display:none}
+@media(max-width:850px){#facts29{top:68px;max-height:calc(100dvh - 86px)}header button{padding:8px;font-size:11px}#status{position:absolute;top:52px;left:14px}#data29{margin-left:auto}#shopsBtn{margin-left:0}}
+@media(max-width:420px){#facts29 section{padding:12px}#facts29 button{padding:7px 9px}header button{padding:7px 6px}}
+
+#facts29 section>div{display:flex;justify-content:space-between}
+#facts29 section>div button{font-size:12px;padding:8px 10px;margin:0}
+#facts29 .when32{display:grid;grid-template-columns:1.15fr 1fr;gap:7px}
+#facts29 input,#facts29 .when32 select{color-scheme:dark;min-width:0;margin:3px 0 6px;padding:10px 8px;border:1px solid #b1dbde4d;background:#143a46;color:white;font:14px 'Segoe UI';border-radius:10px}
+#facts29 input::placeholder{color:#c3d6d7}#facts29 .yes32{color:#9fe1ce}#facts29 button:disabled{opacity:.7;cursor:progress}#facts29 button+a{margin-left:10px}
+@media(max-width:380px){#facts29 section>div button{padding:7px 6px;font-size:11px}}

@@ -1,0 +1,7 @@
+const fs=require('fs'),{build}=require('esbuild')
+const js=n=>fs.readFileSync(n,'utf8').replace(/^\uFEFF/,'')
+const files=js('city95build.mjs').match(/contents:\[(.*?)\.map/)[1].split('...(')[0].match(/'[^']+'/g).map(s=>s.slice(1,-1)).concat('joint91loop')
+const patch=require('./quay96patch.cjs')
+const src=files.map(f=>patch(js(f+'.js'))).join('\n')
+for(const a of ['const villaRange96','const villaStop96','names34[villaStop96.id]'.replace('.id',''),'const buckets=new Map(),paint=new Map()'])if(!src.includes(a))throw Error(a)
+build({stdin:{contents:src,resolveDir:process.cwd()},minify:true,bundle:true,format:'esm',outfile:'quay96app.js'}).then(()=>fs.writeFileSync('quay96index.html',js('city95.html').replace('city95app.js','quay96app.js')))

@@ -1,0 +1,44 @@
+/* V35 · Keep both controls anchored when the thumb moves outside their bounds. */
+#pad #stick35{display:none}
+@media(any-pointer:coarse),(max-width:760px){
+ body.hud34:not(.clean) #pad{
+  position:fixed;display:flex;align-items:center;gap:17px;z-index:3;
+  left:calc(env(safe-area-inset-left) + 35px);
+  bottom:calc(var(--bottom34) + 96px)!important;
+  touch-action:none;user-select:none;-webkit-touch-callout:none;pointer-events:none
+ }
+ body.hud34 #pad button{pointer-events:auto;touch-action:none;-webkit-touch-callout:none;user-select:none;-webkit-tap-highlight-color:transparent}
+ body.hud34 #pad #stick35{
+  position:relative;display:grid;place-items:center;isolation:isolate;width:54px;height:54px;
+  padding:0;border-radius:50%;background:#102f39db;border:1px solid #fff9;
+  box-shadow:0 3px 14px #03262a36;overflow:visible
+ }
+ #stick35:before{
+  content:"";position:absolute;inset:-30px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,#a6d9cd26 0 10px,#0d39425e 11px 43px,#203f5088 44px);
+  border:1px solid #f3fcfa88;box-shadow:inset 0 0 12px #1a2e3e55;
+  opacity:0;transform:scale(.6);transition:opacity .13s,transform .13s
+ }
+ #stick35:after{
+  content:"";position:absolute;inset:5px;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23e4efed' stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M18 7l4-4 4 4M37 18l4 4-4 4M18 37l4 4 4-4M7 18l-4 4 4 4'/%3E%3C/svg%3E") center/contain no-repeat
+ }
+ #stick35 span{
+  width:16px;height:16px;pointer-events:none;border-radius:50%;display:block;position:relative;
+  background:#ffe0a2;box-shadow:0 1px 5px #03181dbb;
+  transform:translate3d(var(--dx35,0px),var(--dy35,0px),0);z-index:1
+ }
+ #pad.moving35 #stick35:before{opacity:1;transform:scale(1)}
+ #pad.moving35 #stick35:after{opacity:.5}
+ #pad.moving35 #stick35 span{width:30px;height:30px;border:1px solid #fff9}
+ body.hud34 #pad #forward{padding:10px 15px;min-height:44px;background:#0c2932e0;border-radius:24px;color:#f4fafb;font-size:12px}
+ body.hud34 #pad #forward:active{background:#ffe0a2;color:#132b35}
+ body.hud34 #pad.moving35 #forward{opacity:.26;pointer-events:none}
+ body.hud34:has(:is(#actions,#shops,#facts29,#routes34,aside):not([hidden]),dialog[open]) #pad{display:none}
+}
+@media(any-pointer:coarse) and (max-height:520px){
+ body.hud34:not(.clean) #pad{bottom:calc(44px + env(safe-area-inset-bottom))!important;gap:14px;flex-direction:column-reverse}
+ body.hud34 #pad #forward{font-size:11px;padding:8px 11px}
+}
+@media(prefers-reduced-motion:reduce){#stick35:before{transition:none}}
+

@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "esbuild": "^0.28.2",
+    "gltfpack": "^1.3.0",
+    "playwright": "^1.66.1",
+    "suncalc": "^2.1.4",
+    "three": "^0.188.0",
+    "three-mesh-bvh": "^0.10.1",
+    "three.quarks": "^0.18.0"
+  },
+  "name": "hjotwin",
+  "private": true,
+  "scripts": {
+    "build": "node city96build.mjs && esbuild deep41.js --bundle --format=esm --minify --outfile=deep41app.js",
+    "start": "python -B v33start.py",
+    "test": "node walk96.cjs smoke"
+  }
+}

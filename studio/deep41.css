@@ -1,0 +1,31 @@
+body:not([data-mode=wreck]) footer>button:not(.dive41),[hidden]{display:none!important}
+footer .dive41{font-size:14px;padding:13px 22px}
+#go41{background:#ffde9e;color:#132b31;box-shadow:0 4px 21px #00182152}
+#go41:hover{background:#fff0cd}#wash41{position:fixed;inset:0;pointer-events:none;background:#80c8c9;z-index:1;opacity:0}
+#meter41,#guide41{position:fixed;right:3.5vw;z-index:2;border:1px solid #d5faff42;border-radius:20px;background:#062733cf;backdrop-filter:blur(16px);color:#eaf6f3}
+#meter41{top:26%;padding:14px;display:grid;justify-items:center;gap:12px;font-variant-numeric:tabular-nums;font-weight:600}
+#meter41 small,#guide41 small{font-size:11px;letter-spacing:.07em;color:#bbdadd}
+#track41{height:20vh;width:3px;background:#d3fbff33;border-radius:2px}
+#depthBar41{background:#ffdfa4;position:relative}
+#depthBar41:after{content:'';position:absolute;bottom:-4px;left:-3px;width:9px;height:9px;border-radius:50%;background:#ffdfa4}
+#guide41{top:15%;width:206px;padding:18px}
+#guide41 button,#guide41 span{display:block;position:relative;width:100%;border:0;background:transparent;color:#bad7d9;text-align:left;padding:10px 0 10px 26px;font-size:13px;backdrop-filter:none}
+#guide41 button{font-weight:600}
+#guide41 button[aria-pressed=true],#guide41 button:hover{color:#ffde9e}
+#guide41 button:before,#guide41 span:before{content:'';position:absolute;left:1px;top:15px;width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px #567279}
+#guide41 button[aria-pressed=true]:before{box-shadow:0 0 0 4px #ffdfa433}
+#guide41 #trace41{position:absolute;width:1px;background:#99ced680;top:55px;bottom:57px;left:23px}
+#guide41 small{display:block;letter-spacing:.02em}
+body[data-mode=surface] article{background:linear-gradient(120deg,#072731dd,#072731a6);border:1px solid #e1fbff33;border-radius:22px;padding:20px 24px;backdrop-filter:blur(12px);text-shadow:none}
+body[data-mode=surface] article h1{font-size:clamp(34px,4vw,60px)}
+body[data-mode=surface] article p{margin-bottom:0}
+body[data-mode=surface] canvas{cursor:pointer}
+@media(max-width:850px){#guide41{top:auto;bottom:130px;left:50%;transform:translateX(-50%);width:min(430px,94vw);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:6px;gap:5px}
+#guide41 #trace41,#guide41 em,#guide41 button:before,#guide41 span:before{display:none}
+#guide41 button,#guide41 span{font-size:12px;padding:4px;width:auto;text-align:center}#guide41 small{width:100%;text-align:center}
+body[data-mode=surface] article{left:3%;top:70px;padding:12px 16px;width:max-content;max-width:94vw}
+body[data-mode=surface] article p{display:none}body[data-mode=surface] h1{margin:4px 0}
+#meter41{top:32%;padding:10px}footer .dive41{padding:10px 14px;font-size:12px}#guide41 span:before{display:none}
+}
+@media(max-width:430px){header{padding:10px 5px}header button,#return{font-size:11px;padding:9px 8px}#guide41{bottom:105px}footer small{max-width:96vw}}
+@media(max-height:570px){#guide41{display:none}#meter41{top:22%;padding:7px;gap:5px}article p{display:none}body[data-mode=surface] article{top:60px;padding:9px 14px}footer .dive41{padding:8px 11px}footer small{display:none}}

@@ -1,0 +1,87 @@
+/* V34. A quiet perimeter around the walk, one panel at a time. */
+.hud34{--edge34:clamp(16px,2.4vw,36px);--ink34:#102c32;--base34:rgba(9,34,41,.91);--gold34:#ffe1a6;--glass34:1px solid #e8faf634;--shadow34:0 6px 24px #01232b26;--top34:calc(18px + env(safe-area-inset-top));--bottom34:calc(30px + env(safe-area-inset-bottom))}
+.hud34 :is(a,button,select,input):focus-visible{outline:3px solid #ffdb8d;outline-offset:3px}
+.hud34 button{transition:background .16s,color .16s}
+.hud34 .icon34:before{content:"";width:19px;height:19px;display:inline-block;flex:none;vertical-align:middle;background:currentColor;mask:var(--icon34) center/contain no-repeat;pointer-events:none}
+.hud34 header{padding:0;inset:var(--top34) var(--edge34) auto;justify-content:space-between;align-items:flex-start;gap:12px;background:none;flex-wrap:nowrap}
+.hud34 header>em,.hud34 footer nav.glass{display:none!important}
+.hud34 :is(#loc34,#strip34,#dock34){display:flex;align-items:center;background:var(--base34);border:var(--glass34);box-shadow:var(--shadow34);backdrop-filter:blur(16px);border-radius:23px}
+.hud34 #loc34{padding:10px 18px 10px 15px;min-width:0;gap:14px;max-width:min(420px,48vw);border-radius:19px}
+.hud34 #loc34 b{font:italic 36px/.95 Georgia;letter-spacing:-2px;color:var(--gold34);padding:0 15px 3px 0;border-right:1px solid #def2ef45}
+.hud34 #here34{min-width:0}
+.hud34 #here34>*{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud34 #where34{font-size:16px;line-height:1.26;font-weight:600;letter-spacing:-.24px}
+.hud34 #weather34{font-size:12px;color:#c3dadb;margin-top:3px;font-variant-numeric:tabular-nums}
+.hud34 #strip34,.hud34 #dock34{gap:3px;padding:5px;border-radius:28px}
+.hud34 :is(#strip34,#dock34) button:not([hidden]),.hud34 #actions #allWalk34{position:static;float:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;height:42px;padding:0 14px;margin:0;background:none;color:#f6faf8;border:none;box-shadow:none;backdrop-filter:none;font:600 13px 'Segoe UI',sans-serif}
+.hud34 :is(#strip34,#dock34) button[hidden],.hud34 #actions[hidden]{display:none!important}
+.hud34 :is(#strip34,#dock34) button:is(:hover,[aria-expanded=true]):not([hidden]){background:#e8fafa21;color:var(--gold34)}
+.hud34 #strip34 #menu34,.hud34 #dock34 #perspective,.hud34 #dock34 #next28{width:42px;font-size:0;gap:0;padding:0}
+.hud34 #menu34:before,.hud34 #next28:before{width:21px;height:21px}
+.hud34 #dock34 #guided28:not([hidden]),.hud34 #dock34 #route34:not([hidden]){background:var(--gold34);color:var(--ink34);padding-inline:19px}
+.hud34 #dock34 #guided28:hover,.hud34 #dock34 #route34:hover{background:#fff1cf}
+.hud34 footer{bottom:var(--bottom34);width:fit-content!important;max-width:96vw!important;display:flex;align-items:center;flex-direction:column;pointer-events:none}
+.hud34 #dock34{pointer-events:auto}
+.hud34 #hint{display:block;padding:7px 14px;max-width:min(600px,90vw);border-radius:15px;white-space:normal;line-height:1.4;background:#071e26cf;text-shadow:none;color:#f5fbfb}
+.hud34 #hint.quiet34{opacity:0}
+.hud34 #actions,.hud34 #routes34,.hud34 aside,.hud34 #shops,.hud34 #facts29{position:fixed;inset:auto var(--edge34) auto auto;top:calc(var(--top34) + 68px)!important;bottom:auto!important;max-height:calc(100dvh - var(--top34) - var(--bottom34) - 138px);max-width:calc(100vw - var(--edge34)*2);width:min(380px,94vw);overflow:auto;border-radius:22px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#65818a transparent;background:#0a252efd;border:var(--glass34);box-shadow:var(--shadow34);z-index:7;color:white}
+.hud34 :is(#actions,#routes34,aside){padding:19px}
+.hud34 #actions:not([hidden]){display:block}
+.hud34 .section34{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.hud34 .section34 h2{font:26px Georgia;margin:0}
+.hud34 .section34 button{width:36px;height:36px;line-height:36px;font-size:21px;padding:0;margin:0}
+.hud34 #actions h3{margin:18px 0 10px;text-transform:uppercase;letter-spacing:1.8px;font-size:11px;color:var(--gold34)}
+.hud34 #links34{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.hud34 #actions #links34>*{display:flex;text-align:left;align-items:center;background:#ceefef14;border-radius:12px!important;font:600 13px 'Segoe UI'!important;color:white!important;padding:12px!important;box-shadow:none;border:none;text-decoration:none}
+.hud34 #actions #links34>*:hover{background:#ceefef2c}
+.hud34 #actions #allWalk34{grid-column:span 2;justify-content:flex-start}
+.hud34 #actions #links34 #sv{display:flex!important;grid-column:span 2}
+.hud34 #status{position:static;display:block;font:13px/1.5 'Segoe UI';margin:0 0 8px;text-shadow:none}
+.hud34 #rest34 button{display:inline-block;font-size:13px;margin:4px 4px 0 0;padding:10px 12px}
+.hud34 #rest34 button[hidden]{display:none}
+.hud34 #help34{font-size:13px;line-height:1.48;color:#bfd6da;margin:15px 0 2px}
+.hud34 #routeList34 button{display:block;text-align:left;border-radius:10px;padding:12px 15px;margin-top:5px;width:100%;font-size:14px}
+.hud34 #routeList34 button:after{content:"→";float:right}
+.hud34 #routes34{left:50%;right:auto;transform:translateX(-50%);top:auto!important;bottom:calc(var(--bottom34) + 67px)!important}
+.hud34 #info{top:calc(var(--top34) + 73px);left:var(--edge34);max-width:min(346px,90vw);max-height:52vh;overflow:auto;line-height:1.48;background:#0a252eed}
+.hud34 #restore34{display:none}
+body.hud34.clean :is(header,footer,#actions,#routes34,#info,#pad,aside,#shops,#divider,#facts29,#pins,small){display:none!important}
+@media(pointer:coarse),(max-width:760px){.hud34.clean #restore34{display:block;position:fixed;top:10px;right:10px;z-index:5;font-size:12px;background:#102e36a1}}
+@media(max-width:860px){
+ .hud34 #strip34 button:not([hidden]){font-size:0;gap:0;width:40px;height:40px;padding:0}
+ .hud34 #loc34{max-width:calc(100vw - 228px)}
+}
+@media(max-width:760px){
+ .hud34{--edge34:10px;--top34:calc(10px + env(safe-area-inset-top));--bottom34:calc(32px + env(safe-area-inset-bottom))}
+ .hud34 #strip34{padding:3px;gap:0}
+ .hud34 #loc34{padding:8px 11px;gap:8px;max-width:calc(100vw - 200px);border-radius:16px}
+ .hud34 #loc34 b{display:none}
+ .hud34 #where34{font-size:14px}
+ .hud34 #weather34{font-size:11px}
+ .hud34 #hint{display:none}
+ .hud34 #pad{bottom:calc(var(--bottom34) + 69px)!important;left:var(--edge34)}
+ .hud34 #forward{padding:14px 18px;font-size:13px;touch-action:none}
+ .hud34 #dock34{gap:1px;padding:4px}
+ .hud34 #dock34 button:not([hidden]){font-size:12px;gap:5px;padding-inline:9px}
+ .hud34 #dock34 #guided28:not([hidden]),.hud34 #dock34 #route34:not([hidden]){padding-inline:11px}
+ .hud34 #dock34 #next28,.hud34 #dock34 #perspective{width:38px}
+ .hud34 #actions,.hud34 #routes34,.hud34 aside,.hud34 #shops,.hud34 #facts29{max-height:calc(100dvh - var(--top34) - 85px);top:calc(var(--top34) + 63px)!important}
+ .hud34 #routes34{bottom:auto!important}
+ .hud34 small{font-size:9px;bottom:calc(5px + env(safe-area-inset-bottom));max-width:96vw;line-height:1.15;pointer-events:none}
+ .hud34 small a{pointer-events:auto}
+}
+@media(max-width:410px){
+ .hud34 #strip34 button:not([hidden]),.hud34 #strip34 #menu34{width:36px}
+ .hud34 #loc34{max-width:calc(100vw - 182px)}
+ .hud34 #dock34 #guided28:before,.hud34 #dock34 #route34:before{display:none}
+}
+@media(max-width:360px){.hud34 #dock34 #allPlaces22:before{display:none}.hud34 #dock34 button:not([hidden]){font-size:11px!important}.hud34 #dock34 #perspective,.hud34 #dock34 #next28{font-size:0!important}}
+@media(max-height:500px){
+ .hud34 #actions,.hud34 #routes34,.hud34 aside,.hud34 #shops,.hud34 #facts29{max-height:calc(100dvh - 92px);top:71px!important;bottom:auto!important}
+ .hud34 #hint{display:none}
+}
+@media(prefers-reduced-motion:reduce){.hud34 button,.hud34 #hint{transition:none}}
+
+.hud34.clean #restore34.peek34{display:block;position:fixed;top:14px;right:14px;z-index:5;font-size:13px;background:#102e36bd}
+.hud34 :is(#strip34,#dock34) button:focus:not(:focus-visible),.hud34 .section34 button:focus:not(:focus-visible){outline:none}
+@media(min-width:761px){.hud34 #actions,.hud34 aside,.hud34 #shops,.hud34 #facts29{top:calc(var(--top34) + 74px)!important}}
