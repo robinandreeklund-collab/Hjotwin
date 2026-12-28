@@ -6,7 +6,7 @@ from bad29 import sensor
 root=Path(__file__).resolve().parent
 def active():
  try:
-  with urlopen('http://127.0.0.1:8745/city97.html',timeout=3) as r:
+  with urlopen('http://127.0.0.1:8745/city98.html',timeout=3) as r:
    return b'city91app.js' in r.read()
  except OSError:return False
 def poll():
