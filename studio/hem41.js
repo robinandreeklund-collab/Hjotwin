@@ -29,7 +29,7 @@ function show(x){
  $('details').textContent=x.broker+' · '+(s.error?'Senast känd uppgift. ':'')+(x.model?'Möjlig huskontur, 4,8 m från kartpunkten. Färg, takform och fönster är uppskattade.':x.shape?'Kartpunkten '+(x.gap?'ligger '+fmt(x.gap)+' m från en möjlig byggnad.':'ligger i byggnadskonturen.')+' Höjden 3,3 m är schematisk.':'Ingen säker matchning till en byggnad.')
  $('open').href=x.url;$('map').hidden=!x.lat
  const east=(x.lon-14.2815)*58488.06533-724.7152,south=(58.3045-x.lat)*111360-320.284
- $('city').hidden=!(Math.abs(east)<1310&&east<790&&Math.abs(south)<1300);$('city').href='city96.html?house='+x.id
+ $('city').hidden=!(Math.abs(east)<1310&&east<790&&Math.abs(south)<1300);$('city').href='city97.html?house='+x.id
  if(x.lat)$('map').href='https://www.openstreetmap.org/?mlat='+x.lat+'&mlon='+x.lon+'#map=18/'+x.lat+'/'+x.lon
  const saved=favorites.includes(x.id)
  $('fav').textContent=saved?'♥':'♡';$('fav').setAttribute('aria-pressed',String(saved));$('fav').setAttribute('aria-label',saved?'Ta bort från sparade':'Spara hus')

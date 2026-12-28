@@ -6,7 +6,7 @@ from datafeed29 import watch
 from homes33 import monitor
 os.chdir(Path(__file__).parent)
 host='127.0.0.1:8745'
-url='http://'+host+'/city96.html'
+url='http://'+host+'/city97.html'
 cache={}
 gate=threading.Lock()
 last=-100

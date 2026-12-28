@@ -12,8 +12,8 @@
      ring.position.set(x,y+.3,z);ring.renderOrder=999;scene.add(ring)
      const label=$('hint')
      label.textContent=row.address+' · Ungefärlig kartpunkt · Hjo Hem'
-     const back=document.querySelector('a[href="./city96.html"]')
-     back.href='./city96.html#'+id
+     const back=document.querySelector('a[href="./city97.html"]')
+     back.href='./city97.html#'+id
      const clear=()=>{scene.remove(ring);if(label.textContent.includes('kartpunkt'))label.textContent='Dra för att titta · WASD för att flyga'}
      canvas.addEventListener('pointerdown',clear,{once:true});nav.addEventListener('click',clear,{once:true});window.addEventListener('keydown',clear,{once:true})
     }

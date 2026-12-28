@@ -12,8 +12,8 @@
   "name": "hjotwin",
   "private": true,
   "scripts": {
-    "build": "node city96build.mjs && esbuild deep41.js --bundle --format=esm --minify --outfile=deep41app.js",
+    "build": "node city97build.mjs && esbuild deep41.js --bundle --format=esm --minify --outfile=deep41app.js",
     "start": "python -B v33start.py",
-    "test": "node walk96.cjs smoke"
+    "test": "node walk97b.cjs smoke"
   }
 }
